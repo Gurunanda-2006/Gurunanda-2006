@@ -61,7 +61,8 @@ An AI chatbot built using **n8n**, helping students get instant updates on exams
 
 #### ⚡ **Automation Suite**
 Built custom automations:
-- 📹 YouTube Summarizer  
+- 📹 YouTube Summarizer
+-  🎓 Smart College Assistant (AI-powered)
 - 💬 WhatsApp Agent  
 - 📧 Bulk Email Automation  
 - 🔗 Webhook GPT Integration  
