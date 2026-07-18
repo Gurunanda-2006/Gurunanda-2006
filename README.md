@@ -11,7 +11,7 @@
 🎨 Experienced as a **Graphic Design Lead** and **Frontend Developer Intern**.  
 💡 I love turning ideas into **interactive, creative, and automated** digital experiences.
 
-📫 **Reach me at:** [gurunanda.punna@gmail.com](mailto:gurunanda.punna@gmail.com)  
+📫 **Reach me at:** [punnagurunandanethaa@gmail.com](mailto:gurunanda.punna@gmail.com)  
 🌐 **Portfolio:** [gurunanda-punna.vercel.app](https://gurunanda-punna.vercel.app)  
 💼 **LinkedIn:** [punna-gurunanda](https://linkedin.com/in/punna-gurunanda-653432312)  
 
